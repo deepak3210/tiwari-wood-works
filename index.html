@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5a3218" />
+  <title>तिवारी वुड वर्क्स एंड फर्नीचर | Pratapगढ़</title>
+  <meta name="description" content="प्रतापगढ़ में मजबूत और टिकाऊ कस्टम लकड़ी का फर्नीचर — पलंग, सोफा, दरवाजे, चौखट, खिड़की, कुर्सी और शादी सेट।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --brown:#5b351f; --brown-dark:#342016; --wood:#8a572f; --cream:#fbf7ef; --amber:#c89148; --gold:#ddb56d; --green:#25d366; --text:#30251e; --muted:#74685f; --line:#eadfd1; --white:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"Noto Sans Devanagari","DM Sans",sans-serif; color:var(--text); background:var(--cream); }
+    a { color:inherit; text-decoration:none; }
+    button,input,select,textarea { font:inherit; }
+    .container { width:min(1160px, calc(100% - 32px)); margin-inline:auto; }
+    .topbar { background:var(--brown-dark); color:#fff7e8; text-align:center; font-size:.82rem; letter-spacing:.08em; padding:7px 12px; }
+    header { position:sticky; top:0; z-index:50; background:rgba(251,247,239,.96); border-bottom:1px solid var(--line); backdrop-filter:blur(12px); }
+    .nav { height:78px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:11px; min-width:0; }
+    .brand-mark { width:48px; height:48px; flex:none; display:grid; place-items:center; border-radius:50%; background:var(--brown); color:var(--gold); border:2px solid #d8ba81; font-family:serif; font-size:24px; }
+    .brand-text strong { display:block; color:var(--brown); font-size:1.08rem; line-height:1.15; }
+    .brand-text span { display:block; color:var(--muted); font-family:"DM Sans",sans-serif; font-size:.72rem; margin-top:3px; }
+    nav { display:flex; align-items:center; gap:24px; }
+    nav a { font-size:.9rem; font-weight:700; }
+    nav a:hover { color:var(--wood); }
+    .call-btn,.primary-btn,.outline-btn { min-height:46px; display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:8px; padding:0 18px; font-weight:800; transition:.2s ease; }
+    .call-btn { background:var(--brown); color:#fff; }
+    .call-btn:hover,.primary-btn:hover { background:var(--brown-dark); transform:translateY(-1px); }
+    .menu-btn { display:none; border:0; background:transparent; font-size:26px; color:var(--brown); }
+
+    .hero { min-height:610px; display:flex; align-items:center; position:relative; overflow:hidden; background:linear-gradient(90deg, rgba(43,29,20,.92) 0%, rgba(43,29,20,.72) 48%, rgba(43,29,20,.18) 100%), url('https://images.pexels.com/photos/34946066/pexels-photo-34946066.jpeg?auto=compress&cs=tinysrgb&w=1800') center/cover; color:#fff; }
+    .hero::after { content:""; position:absolute; inset:auto 0 0; height:90px; background:linear-gradient(transparent,rgba(35,23,15,.24)); }
+    .hero-content { position:relative; z-index:2; max-width:680px; padding:70px 0; }
+    .eyebrow { display:inline-flex; align-items:center; gap:9px; color:#f1ce91; font-weight:800; text-transform:uppercase; letter-spacing:.12em; font-size:.78rem; }
+    .eyebrow::before { content:""; width:38px; height:2px; background:var(--gold); }
+    h1 { max-width:650px; margin:18px 0 16px; font-size:clamp(2.35rem,5vw,4.7rem); line-height:1.05; letter-spacing:-.035em; }
+    .hero h1 span { color:#edc985; }
+    .hero-tagline { max-width:590px; margin:0 0 28px; font-size:clamp(1rem,2vw,1.18rem); line-height:1.75; color:#f7eee2; }
+    .hero-actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .primary-btn { background:var(--amber); color:#fff; border:1px solid var(--amber); }
+    .outline-btn { color:#fff; border:1px solid rgba(255,255,255,.7); background:rgba(255,255,255,.08); }
+    .outline-btn:hover { background:#fff; color:var(--brown); }
+
+    section { padding:82px 0; }
+    .section-heading { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:34px; }
+    .section-heading h2 { margin:5px 0 0; color:var(--brown-dark); font-size:clamp(1.8rem,3vw,2.55rem); line-height:1.2; }
+    .kicker { color:var(--wood); font-family:"DM Sans",sans-serif; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+
+    .filters { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 12px; scrollbar-width:none; }
+    .filters::-webkit-scrollbar { display:none; }
+    .filter { flex:none; border:1px solid var(--line); background:#fff; color:var(--text); border-radius:999px; min-height:42px; padding:0 15px; cursor:pointer; font-size:.84rem; font-weight:700; }
+    .filter.active { background:var(--brown); border-color:var(--brown); color:#fff; }
+    .products-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .product-card { overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow:0 10px 30px rgba(70,49,34,.06); transition:.25s ease; }
+    .product-card:hover { transform:translateY(-5px); box-shadow:0 16px 36px rgba(70,49,34,.12); }
+    .product-card.hidden { display:none; }
+    .product-image { height:230px; position:relative; overflow:hidden; background:#eee4d5; }
+    .product-image img { width:100%; height:100%; object-fit:cover; transition:.4s ease; }
+    .product-card:hover img { transform:scale(1.04); }
+    .product-tag { position:absolute; top:12px; left:12px; border-radius:999px; background:rgba(52,32,22,.88); color:#fff; padding:6px 10px; font-size:.72rem; }
+    .product-body { padding:18px; }
+    .product-body h3 { margin:0 0 4px; color:var(--brown-dark); font-size:1.12rem; }
+    .english-title { color:var(--muted); font-family:"DM Sans",sans-serif; font-size:.78rem; }
+    .product-body p { min-height:44px; margin:10px 0 14px; color:#66594f; font-size:.86rem; line-height:1.55; }
+    .wood-line { display:flex; justify-content:space-between; align-items:center; gap:10px; border-top:1px solid var(--line); padding-top:13px; }
+    .wood-line span { font-size:.78rem; color:var(--wood); font-weight:800; }
+    .wa-small { min-height:40px; display:inline-flex; align-items:center; justify-content:center; border-radius:7px; background:#eaf8ef; color:#168747; padding:0 11px; font-size:.78rem; font-weight:800; }
+
+    .why { background:#f2eadf; }
+    .features { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .feature { background:rgba(255,255,255,.72); border:1px solid #dfd2c0; border-radius:10px; padding:24px 20px; }
+    .feature-icon { width:44px; height:44px; display:grid; place-items:center; border-radius:50%; background:var(--brown); color:#f1cf91; font-size:19px; margin-bottom:16px; }
+    .feature h3 { margin:0 0 7px; color:var(--brown-dark); font-size:1rem; }
+    .feature p { margin:0; color:var(--muted); font-size:.84rem; line-height:1.55; }
+
+    .custom-wrap { display:grid; grid-template-columns:.75fr 1.25fr; gap:48px; align-items:center; }
+    .custom-copy h2 { margin:8px 0 14px; color:var(--brown-dark); font-size:clamp(1.8rem,3vw,2.45rem); line-height:1.2; }
+    .custom-copy p { color:var(--muted); line-height:1.75; }
+    .custom-form { background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px; box-shadow:0 14px 40px rgba(70,49,34,.08); }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field { display:flex; flex-direction:column; gap:6px; }
+    .field.full { grid-column:1/-1; }
+    label { color:var(--brown-dark); font-size:.82rem; font-weight:800; }
+    input,select,textarea { width:100%; border:1px solid #ddd1c2; border-radius:7px; background:#fdfcf9; color:var(--text); padding:12px 13px; outline:none; }
+    input:focus,select:focus,textarea:focus { border-color:var(--wood); box-shadow:0 0 0 3px rgba(138,87,47,.09); }
+    textarea { min-height:100px; resize:vertical; }
+    .submit-wa { width:100%; min-height:52px; margin-top:14px; border:0; border-radius:8px; background:#1f9d50; color:#fff; font-weight:800; cursor:pointer; }
+
+    footer { background:var(--brown-dark); color:#f4eadf; padding:58px 0 18px; }
+    .footer-grid { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:44px; }
+    .footer-brand h3 { margin:0 0 10px; color:#fff; }
+    .footer-brand p,.footer-col p,.footer-col a { color:#d8cbbd; font-size:.88rem; line-height:1.8; }
+    .footer-col h4 { margin:0 0 12px; color:#edc985; }
+    .footer-col a { display:block; }
+    .copyright { margin-top:38px; border-top:1px solid rgba(255,255,255,.1); padding-top:16px; text-align:center; color:#baa99a; font-size:.75rem; }
+    .floating-wa { position:fixed; z-index:60; right:18px; bottom:18px; width:58px; height:58px; display:grid; place-items:center; border-radius:50%; background:var(--green); color:#fff; box-shadow:0 10px 28px rgba(20,120,61,.35); font-size:29px; }
+
+    @media (max-width:900px) {
+      nav { display:none; position:absolute; top:78px; left:0; right:0; background:#fbf7ef; border-bottom:1px solid var(--line); padding:16px; flex-direction:column; align-items:stretch; }
+      nav.open { display:flex; }
+      nav a { padding:8px; }
+      .menu-btn { display:block; }
+      .nav > .call-btn { margin-left:auto; }
+      .products-grid { grid-template-columns:repeat(2,1fr); }
+      .features { grid-template-columns:repeat(2,1fr); }
+      .custom-wrap { grid-template-columns:1fr; gap:24px; }
+    }
+    @media (max-width:620px) {
+      .container { width:min(100% - 24px,1160px); }
+      .topbar { font-size:.7rem; }
+      .nav { height:68px; }
+      .brand-mark { width:42px; height:42px; font-size:20px; }
+      .brand-text strong { max-width:210px; font-size:.82rem; }
+      .brand-text span { display:none; }
+      .nav > .call-btn { width:44px; min-height:44px; padding:0; }
+      .nav > .call-btn span:last-child { display:none; }
+      nav { top:68px; }
+      .hero { min-height:560px; background-position:62% center; }
+      .hero-content { padding:55px 0; }
+      h1 { font-size:2.45rem; }
+      .hero-tagline { max-width:430px; }
+      .hero-actions { width:100%; }
+      .hero-actions a { flex:1; padding-inline:10px; font-size:.88rem; }
+      section { padding:58px 0; }
+      .section-heading { margin-bottom:24px; }
+      .products-grid { grid-template-columns:1fr; }
+      .product-image { height:245px; }
+      .features { grid-template-columns:1fr 1fr; }
+      .feature { padding:18px 15px; }
+      .form-grid { grid-template-columns:1fr; }
+      .field.full { grid-column:auto; }
+      .footer-grid { grid-template-columns:1fr; gap:26px; }
+      .floating-wa { width:54px; height:54px; right:14px; bottom:14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">॥ श्री विश्वकर्मा नमः ॥ &nbsp; • &nbsp; हस्तनिर्मित &nbsp; • &nbsp; विश्वास के साथ गुणवत्ता</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Tiwari Wood Works home">
+        <div class="brand-mark">TW</div>
+        <div class="brand-text"><strong>तिवारी वुड वर्क्स एंड फर्नीचर</strong><span>Tiwari Wood Works & Furniture</span></div>
+      </a>
+      <nav id="navLinks">
+        <a href="#home">Home</a><a href="#products">Products</a><a href="#custom">Custom Orders</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="call-btn" href="tel:+917706095069"><span>📞</span><span>Call Now</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">सागवान • शीशम • मजबूत निर्माण</div>
+          <h1>तिवारी वुड वर्क्स <span>& फर्नीचर</span></h1>
+          <p class="hero-tagline">यहाँ सभी प्रकार के मजबूत एवं टिकाऊ हस्तनिर्मित लकड़ी के फर्नीचर ऑर्डर पर तैयार किए जाते हैं। / Strong, durable handmade wooden furniture crafted on order.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#products">Explore Furniture</a>
+            <a class="outline-btn" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="kicker">Our Collection / हमारा संग्रह</div><h2>हस्तनिर्मित फर्नीचर</h2></div>
+        </div>
+        <div class="filters" aria-label="Product categories">
+          <button class="filter active" data-filter="all">All / सभी</button>
+          <button class="filter" data-filter="bed">Beds / पलंग</button>
+          <button class="filter" data-filter="sofa">Sofa Sets / सोफा</button>
+          <button class="filter" data-filter="doors">Doors & Frames / दरवाजे व चौखट</button>
+          <button class="filter" data-filter="windows">Windows / खिड़की</button>
+          <button class="filter" data-filter="chauki">Chauki / चौकी</button>
+          <button class="filter" data-filter="chairs">Chairs & Dining / कुर्सी व डाइनिंग</button>
+          <button class="filter" data-filter="wedding">Almirah & Wedding / अलमारी व शादी सेट</button>
+        </div>
+        <div class="products-grid" id="productsGrid">
+          <article class="product-card" data-category="bed">
+            <div class="product-image">
+              <img src="assets/palang.jpg" alt="रस्सी से बुनी देसी चारपाई" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>देसी रस्सी पलंग</h3>
+              <div class="english-title">Handwoven Charpai</div>
+              <p>मजबूत लकड़ी के पाये और हाथ से बुनी आरामदायक रस्सी।</p>
+              <div class="wood-line">
+                <span>▰ लकड़ी और रस्सी</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=Namaste%2C%20mujhe%20desi%20rassi%20palang%20ke%20baare%20mein%20jaankari%20chahiye">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="bed">
+            <div class="product-image">
+              <img src="assets/palang2.jpg" alt="पारंपरिक बुना हुआ देसी पलंग" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>पारंपरिक बुनाई वाला पलंग</h3>
+              <div class="english-title">Traditional Woven Palang</div>
+              <p>गाँव के घरों के लिए टिकाऊ, हवादार और आरामदायक चारपाई।</p>
+              <div class="wood-line">
+                <span>▰ कस्टम साइज</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=Namaste%2C%20mujhe%20paramparik%20palang%20ke%20baare%20mein%20jaankari%20chahiye">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="chauki">
+            <div class="product-image">
+              <img src="assets/chauki.jpg" alt="सादी मजबूत लकड़ी की चौकी" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>मजबूत लकड़ी की चौकी</h3>
+              <div class="english-title">Solid Wooden Chauki</div>
+              <p>बैठने या रोजमर्रा के उपयोग के लिए मजबूत लकड़ी की चौकी।</p>
+              <div class="wood-line">
+                <span>▰ अपनी पसंद की लकड़ी</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=Namaste%2C%20mujhe%20lakdi%20ki%20chauki%20ke%20baare%20mein%20jaankari%20chahiye">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="chauki">
+            <div class="product-image">
+              <img src="assets/pooja-chauki.jpg" alt="पूजा के लिए लकड़ी की छोटी चौकी" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>पूजा चौकी</h3>
+              <div class="english-title">Pooja Chauki</div>
+              <p>पूजा घर के लिए सुंदर फिनिश और मजबूत पायों वाली चौकी।</p>
+              <div class="wood-line">
+                <span>▰ कस्टम डिजाइन</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=Namaste%2C%20mujhe%20pooja%20chauki%20ke%20baare%20mein%20jaankari%20chahiye">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="bed">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/7148847/pexels-photo-7148847.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="मुंबई के आधुनिक घर से रंगीन भारतीय बेडरूम" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>शाही सागवान पलंग</h3>
+              <div class="english-title">Royal Sagwan Bed</div>
+              <p>मजबूत हैडबोर्ड, स्टोरेज विकल्प और पारंपरिक नक्काशी।</p>
+              <div class="wood-line">
+                <span>▰ Sagwan / सागवान</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="bed">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/31925629/pexels-photo-31925629.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="अहमदाबाद के घर का लकड़ी के पलंग वाला बेडरूम" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>डबल शीशम पलंग</h3>
+              <div class="english-title">Double Sheesham Bed</div>
+              <p>लंबे समय तक चलने वाला मजबूत फ्रेम और प्रीमियम फिनिश।</p>
+              <div class="wood-line">
+                <span>▰ Sheesham / शीशम</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="sofa">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/34946066/pexels-photo-34946066.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="केरल के घर में लकड़ी का सोफा और बैठक" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>लकड़ी का क्लासिक सोफा</h3>
+              <div class="english-title">Classic Wooden Sofa Set</div>
+              <p>कुशनयुक्त आरामदायक सीटिंग और मजबूत लकड़ी की बनावट।</p>
+              <div class="wood-line">
+                <span>▰ Sagwan / सागवान</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="sofa">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/7148846/pexels-photo-7148846.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="मुंबई के आधुनिक बैठक कक्ष में सोफा और लकड़ी का फर्नीचर" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>दालान विंटेज सोफा</h3>
+              <div class="english-title">Vintage Drawing Room Sofa</div>
+              <p>आधुनिक घरों के लिए पारंपरिक और सुरुचिपूर्ण डिजाइन।</p>
+              <div class="wood-line">
+                <span>▰ Sheesham / शीशम</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="doors">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/9209430/pexels-photo-9209430.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="आधुनिक भारतीय घर का जालीदार लकड़ी का दरवाजा" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>सजावटी मुख्य दरवाजा</h3>
+              <div class="english-title">Carved Main Door</div>
+              <p>भारी, टिकाऊ और नक्काशीदार घर का आकर्षक मुख्य प्रवेश।</p>
+              <div class="wood-line">
+                <span>▰ Sagwan / सागवान</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="doors">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/9209430/pexels-photo-9209430.jpeg?auto=compress&cs=tinysrgb&w=1200&fit=crop" alt="भारतीय घर की लकड़ी की चौखट और दरवाजे का नमूना" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>कस्टम दरवाजा चौखट</h3>
+              <div class="english-title">Custom Door Frame</div>
+              <p>माप के अनुसार चौखट और मजबूत फिटिंग के लिए उपलब्ध।</p>
+              <div class="wood-line">
+                <span>▰ Custom Wood / अपनी पसंद</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="windows">
+            <div class="product-image">
+              <img src="assets/window.jpg" alt="लकड़ी का नक्काशीदार भारतीय खिड़की फ्रेम" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>सागवान खिड़की फ्रेम</h3>
+              <div class="english-title">Sagwan Window Frame</div>
+              <p>मौसम रोधी और मजबूती के साथ खूबसूरत लकड़ी का फ्रेम।</p>
+              <div class="wood-line">
+                <span>▰ Sagwan / सागवान</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="windows">
+            <div class="product-image">
+              <img src="assets/window2.jpg" alt="कई पल्लों वाला लकड़ी का खिड़की फ्रेम" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>कई पल्लों वाली खिड़की</h3>
+              <div class="english-title">Multi-Panel Window Frame</div>
+              <p>घर के नाप के अनुसार मजबूत लकड़ी की खिड़की और फ्रेम।</p>
+              <div class="wood-line">
+                <span>▰ सागवान / शीशम</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=Namaste%2C%20mujhe%20lakdi%20ki%20khidki%20ke%20baare%20mein%20jaankari%20chahiye">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="chairs">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/35631291/pexels-photo-35631291.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="थ्रिस्सूर के आधुनिक कैफे में लकड़ी की डाइनिंग कुर्सियाँ" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>डाइनिंग चेयर सेट</h3>
+              <div class="english-title">Dining Chair Set</div>
+              <p>आरामदायक सीट और पारिवारिक भोजन के लिए मजबूत सेट।</p>
+              <div class="wood-line">
+                <span>▰ Sheesham / शीशम</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="chairs">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/35631403/pexels-photo-35631403.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="थ्रिस्सूर के कैफे की आधुनिक लकड़ी की बैठक कुर्सी" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>ड्रॉइंग रूम कुर्सी</h3>
+              <div class="english-title">Drawing Room Chair</div>
+              <p>शानदार फिनिश और आरामदायक बैक सपोर्ट के साथ।</p>
+              <div class="wood-line">
+                <span>▰ Custom / कस्टम</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="wedding">
+            <div class="product-image">
+              <img src="https://images.pexels.com/photos/36195703/pexels-photo-36195703.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="पुणे के आधुनिक बेडरूम में लकड़ी की बड़ी अलमारी" loading="lazy">
+              <span class="product-tag">Made to Order</span>
+            </div>
+            <div class="product-body">
+              <h3>शादी अलमारी सेट</h3>
+              <div class="english-title">Wedding Almirah Set</div>
+              <p>बड़ी क्षमता और सुंदर नक्काशी वाली शादी के लिए विशेष अलमारी।</p>
+              <div class="wood-line">
+                <span>▰ Sagwan / Sheesham</span>
+                <a class="wa-small" target="_blank" rel="noopener" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9A%E0%A4%A4%E0%A4%BE%20%E0%A4%B9%E0%A5%82%E0%A4%81%2E">व्हाट्सएप पर पूछें</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="container">
+        <div class="section-heading"><div><div class="kicker">Why Choose Us / क्यों चुनें हमें</div><h2>विश्वास और उत्कृष्ट कारीगरी</h2></div></div>
+        <div class="features">
+          <article class="feature"><div class="feature-icon">✦</div><h3>हस्तनिर्मित कारीगरी<br><small>100% Handmade Craftsmanship</small></h3><p>प्रत्येक टुकड़ा अनुभवी कारीगरों द्वारा सटीकता से बनाया जाता है।</p></article>
+          <article class="feature"><div class="feature-icon">▰</div><h3>मजबूत सीजनिंग वाली लकड़ी<br><small>Seasoned Strong Wood</small></h3><p>सागवान और शीशम जैसी टिकाऊ लकड़ियों का सावधानीपूर्वक चयन।</p></article>
+          <article class="feature"><div class="feature-icon">↔</div><h3>अपने साइज और डिजाइन का<br><small>Custom Size & Design</small></h3><p>घर और बजट के अनुसार डिजाइन, साइज और फिनिशिंग ऑर्डर पर।</p></article>
+          <article class="feature"><div class="feature-icon">♕</div><h3>शादी का विशेष फर्नीचर<br><small>Wedding Furniture Packages</small></h3><p>अलमारी, पलंग और अन्य शादी सेट के लिए विशेष पैकेज उपलब्ध।</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="custom">
+      <div class="container custom-wrap">
+        <div class="custom-copy"><div class="kicker">Custom Order / अपना ऑर्डर दें</div><h2>अपना मनचाहा फर्नीचर बनवाइए</h2><p>अपना नाम, सामान और साइज बताइए। हमारी टीम आपके लिए सीधा WhatsApp पर जवाब देगी।</p></div>
+        <form class="custom-form" id="customForm">
+          <div class="form-grid">
+            <div class="field"><label for="customerName">Name / आपका नाम</label><input id="customerName" name="name" placeholder="अपना नाम लिखें" required /></div>
+            <div class="field"><label for="itemType">Item Type / सामान का प्रकार</label><select id="itemType" name="item" required><option value="">Choose item</option><option>Bed / पलंग</option><option>Sofa / सोफा</option><option>Door Frame / दरवाजा चौखट</option><option>Window Frame / खिड़की चौखट</option><option>Chair / कुर्सी</option><option>Full House Woodwork / पूर्ण लकड़ी का काम</option><option>Wedding Set / शादी सेट</option></select></div>
+            <div class="field full"><label for="customerMessage">Custom Size / आपका प्रश्न</label><textarea id="customerMessage" name="message" placeholder="साइज, लकड़ी का नाम या किसी प्रकार की जानकारी लिखें..." required></textarea></div>
+          </div>
+          <button class="submit-wa" type="submit">Send Query on WhatsApp / व्हाट्सएप पर भेजें</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><h3>तिवारी वुड वर्क्स एंड फर्नीचर</h3><p>Tiwari Wood Works & Furniture</p><p>मजबूत लकड़ी, भरोसेमंद कारीगरी और समय पर सेवा।</p></div>
+        <div class="footer-col"><h4>हमसे संपर्क करें / Contact</h4><a href="tel:+917706095069">📞 दीपक तिवारी — +91 7706095069</a><a href="tel:+919792240405">📞 कौशलेन्द्र मणि तिवारी — +91 9792240405</a><a target="_blank" rel="noopener" href="https://wa.me/917706095069">💬 WhatsApp Chat</a></div>
+        <div class="footer-col"><h4>दुकान का पता / Address</h4><p>कौशलेन्द्र मणि तिवारी<br>मऊ, जमताली मार्केट के पास,<br>रानीगंज, प्रतापगढ़, उ०प्र० - 230302<br>Mau, Near Jamtali Market, Raniganj, Pratapgarh, UP 230302</p></div>
+      </div>
+      <div class="copyright">© 2026 Tiwari Wood Works & Furniture • Proprietor: कौशलेन्द्र मणि तिवारी</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.filter').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+        button.classList.add('active');
+        const category = button.dataset.filter;
+        document.querySelectorAll('.product-card').forEach(card => {
+          card.classList.toggle('hidden', category !== 'all' && card.dataset.category !== category);
+        });
+      });
+    });
+
+    document.getElementById('customForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const item = document.getElementById('itemType').value;
+      const message = document.getElementById('customerMessage').value.trim();
+      const text = `नमस्ते तिवारी जी, मेरा नाम ${name} है। मुझे ${item} चाहिए।\nमेरा साइज/प्रश्न: ${message}`;
+      window.open('https://wa.me/917706095069?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+    });
+
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+  </script>
+
+  <a class="floating-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" href="https://wa.me/917706095069?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%B0%E0%A5%82%E0%A4%B0ि
